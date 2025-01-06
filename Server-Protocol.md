@@ -14,7 +14,7 @@ contains:
 > * `PlayerData` contains the information of all players on the server. Stored in class PlayerData.
 
 ## Tag "updateAllPlayers"
-every time the client receives this data package, the status of all players on clients will be updated. Including position, hp, items, rotation
+Every time the client receives this data package, the status of all players on clients will be updated. Including position, hp, items, rotation
 
 contains:
 * `Map<String, PlayerData>` 
@@ -43,5 +43,35 @@ The targeted player casts a fireball
 
 
 
-# Server To Client
+# Server To Client (Server Send)
+
+## Tag "updatePosition"
+The position and direction of the player will be updated.
+
+contains
+* `float x` x world position
+* `float y` y world position
+* `float Rx` x rotation vector
+* `float Ry` y rotation vector
+
+## Tag "init"
+contains
+* `float x` x world position
+* `float y` y world position
+* `String name` name of the player
+* `float hp`
+* `String classtype` class of the player ("Mage" e.g)
+
+
+##Tag "playerAction"
+contains:
+* `String targetId ` The id of the targeted player, who has done this action
+* `String actionType ` defines what kinds of action the player has done.
+* `<extra information> (undefined data structure)` according to the action type, this data package may have different data.
+
+### actionType=="Fireball"
+The targeted player casts a fireball
+
+### actionType=="TakeDamage" 
+* `float damage` The targeted player recieves the damage.
 
