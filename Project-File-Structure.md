@@ -1,3 +1,7 @@
+# Class Diagramm UML
+![image](https://github.com/user-attachments/assets/8e2784d1-d267-4a2f-b871-dfdc2fc148d7)
+
+
 # File Structure Overview
 
 **This file structure organizes the project’s classes by responsibility and hierarchy. Here’s a quick breakdown:**
