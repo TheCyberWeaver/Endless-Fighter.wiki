@@ -1,7 +1,7 @@
 ## Setting Up for Contributors
 If you want to contribute to this project:
 
-- Email us and become a contributor (3318193092@qq.com).
+- Contact us and become a contributor.
 - Install and open IntelliJ IDE. (You can use your own code editor, as long as you are familiar with Git)
 - In tab **Getting Start with VCS**.
 ![](https://github.com/TheCyberWeaver/InfoTestProject/blob/master/img_3.png)
