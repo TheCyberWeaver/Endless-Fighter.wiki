@@ -1,5 +1,10 @@
 
+This page explains the protocol between client and server.
+# Communication graph - Initialization
+![image](https://github.com/user-attachments/assets/b40a10bd-daa4-485a-9e48-5cd9528417d7)
 
+# Communication graph - ongoing Game & Disconnect
+![image](https://github.com/user-attachments/assets/7e9d1f87-e1d6-4352-98a3-6a711e93e095)
 
 # Server To Client (Client Listen)
 
