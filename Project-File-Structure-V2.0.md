@@ -35,3 +35,9 @@
 
 6. **`MainGameScreen`, `StartScreen`**
    - Represent different stages or screens in the game, such as the title screen and the main gameplay screen.
+
+# Platforms
+
+- `core`: Main module with the application logic shared by all platforms.
+- `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
+
