@@ -6,5 +6,6 @@ A student project made by the members of Info class of Privates Gymnasium Schlos
 
 Coming Soon in Release page. We are now in developing phase.
 
-
+# For Contributors
+[Development Rules] (https://github.com/TheCyberWeaver/InfoTestProject/wiki/For-Contributors)
 
