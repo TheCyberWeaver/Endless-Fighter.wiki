@@ -1,5 +1,5 @@
 # For Gamers
-Coming Soon
+1. [Install the Game](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Install-the-Game)
 
 
 # For New Contributors
