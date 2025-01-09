@@ -1,11 +1,12 @@
-A student project made by the members of Info class of Privates Gymnasium Schloss Torgelow
-# Project Demo
-![img.png](img.png)
+# For Gamers
+Coming Soon
 
-# Install the Game
 
-Coming Soon in Release page. We are now in developing phase.
-
-# For Contributors
-[Development Rules](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Development-Flow-&-Rules)
+# For New Contributors
+Pls read through the following pages:
+1. [Setting Up Development Environment](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Setting-Up-Development-Environment)
+2. [Development Rules](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Development-Flow-&-Rules)
+## Extra Helps
+1. [File Structure](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Project-File-Structure-V2.0)
+2. [Server Protocol](https://github.com/TheCyberWeaver/InfoTestProject/wiki/Server-Protocol-V2.0)
 
