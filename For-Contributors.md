@@ -39,9 +39,11 @@ We don't enforce strict branch rules. During early development, it's recommended
 
 ## Debugging
 Before committing your code, ensure any temporary logging output is in the format:
+***
 `Logger.log("[ServerConnection Warning/Debug/Error]: Example Logging Information", false);`
+***
 instead of using `System.out.println("something");`
-
+***
 - `Logger.log("something");`  
   By using `Logger`, your logging will also be saved in `asset/log/app.log`, and it won’t clutter other developers’ output.
 - `Logger.log("something", false);`  
